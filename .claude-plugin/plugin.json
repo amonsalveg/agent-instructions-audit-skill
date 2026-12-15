@@ -1,0 +1,7 @@
+{
+  "name": "agent-instructions-audit",
+  "description": "Audits a CLAUDE.md, skill or system prompt for patterns that make current models worse, and rewrites it shorter.",
+  "version": "1.0.0",
+  "author": { "name": "Andrés Monsalve" },
+  "license": "MIT"
+}
